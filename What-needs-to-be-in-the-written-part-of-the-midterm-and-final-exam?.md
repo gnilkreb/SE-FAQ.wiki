@@ -1,4 +1,4 @@
-## Your blog post should contain the information listed in this table. 
+## Your blog post should contain the information listed in [this table](https://github.com/gnilkreb/SE-FAQ/wiki/What-needs-to-be-in-the-written-part-of-the-midterm-and-final-exam%3F). 
 
 | Requirements (Sem1, Sem2)                                                                                                                                                                                      | Link and Comments |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
